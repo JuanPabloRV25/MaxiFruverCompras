@@ -1,9 +1,7 @@
 # Fruver Salles para Android
 
-[Descargar e instalar Fruver Salles](Distribucion/Fruver-Salles.apk)
+[Descargar el APK firmado](Distribucion/Fruver-Salles.apk)
 
-APK firmado, versión 0.3.0. Compatible con Android 7 o posterior.
+Versión 0.3.1. En esta actualización la pantalla se carga desde el propio APK. Si ya instalaste la 0.3.0, abre la descarga y selecciona Actualizar. Después abre Fruver Salles y comparte con el responsable la referencia del Android que muestra la app.
 
-Abre el archivo descargado en el Android principal e instala la app. Al abrir Fruver Salles por primera vez aparecerá una referencia del dispositivo. Compártela con quien administra la planilla para completar su autorización. Luego la aplicación abre directamente.
-
-SHA-256 del APK `c04614637ea07d6b76d6b3828e77d007c53edd3a8f71a52e330bae05b8ff815c`.
+SHA-256 del archivo `e85e8f3f34b8a9581151d52bdb43504b005abc8da1d5cab4f318b8aa1ab1d507`.
