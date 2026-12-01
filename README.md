@@ -2,6 +2,8 @@
 
 [Descargar el APK firmado](Distribucion/Fruver-Salles.apk)
 
-La versión 0.3.3 carga la planilla y su logo desde un recurso de Android. Abre el archivo descargado y selecciona **Actualizar**. Después abre Fruver Salles y comparte con el responsable la referencia que muestra la app para vincular ese dispositivo. Si aparece un aviso, envía la versión y la etapa que muestra la pantalla.
+La versión 0.4.0 presenta cada producto en dos líneas en el celular. La fila de categorías lleva al primer producto de cada grupo. Historial, Guardar planilla y Más están en el menú junto a la fecha.
 
-SHA-256 del APK `b4f5586baf22471c630b119871fa510a232d28de2821e3e3aef1bfcfe405ccaf`.
+Abre el archivo descargado y selecciona **Actualizar**. Si el Android ya está vinculado, abre Fruver Salles y prueba la planilla. En un Android nuevo, comparte con el responsable la referencia que aparece en la app.
+
+SHA-256 del APK `f07ea25d2e97dfcc7941fd2a4988537cb1e4b4355bc0defa4ed59c43a5dd40f1`.
